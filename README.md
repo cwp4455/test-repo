@@ -1,2 +1,1 @@
-# test-repo
-Test repository created via Doubao
+Hello from Doubao
